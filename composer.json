@@ -32,10 +32,10 @@
         "ext-pcre": "*"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "3.95.32",
-        "phpstan/phpstan": "2.3.7",
-        "phpstan/phpstan-phpunit": "2.1.4",
-        "phpstan/phpstan-strict-rules": "2.1.2",
+        "friendsofphp/php-cs-fixer": "3.95.33",
+        "phpstan/phpstan": "2.4.1",
+        "phpstan/phpstan-phpunit": "2.1.11",
+        "phpstan/phpstan-strict-rules": "2.1.3",
         "phpunit/phpunit": "11.5.57"
     },
     "autoload": {
