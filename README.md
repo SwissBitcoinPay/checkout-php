@@ -456,17 +456,15 @@ signature's time may depend on its secret. The secrets it signs with are per ord
 derived from the integration key; an attacker would have to time many signatures on your server
 itself.
 
-Development only (exact versions, locked in `composer.lock`, MIT or BSD-3-Clause, none shipped;
-`composer update` takes no release under a week old: `config.policy.cooldown` of
-`composer.json`, Composer 2.11 or later, as Dependabot's cooldown):
+Development only (exact versions, locked in `composer.lock`, MIT or BSD-3-Clause, none shipped):
 
 | Package                                   | Why                                    | Alternative set aside                              | Licence      |
 | ----------------------------------------- | -------------------------------------- | -------------------------------------------------- | ------------ |
 | `phpunit/phpunit` 11.5.57                 | Tests (11.5: the last to run on 8.2).  | Pest: a layer over PHPUnit, one more dependency.   | BSD-3-Clause |
-| `phpstan/phpstan` 2.3.5                   | Static analysis, level max.            | Psalm: one analyser is enough.                     | MIT          |
-| `phpstan/phpstan-strict-rules` 2.1.1      | Stricter checks.                       | —                                                  | MIT          |
-| `phpstan/phpstan-phpunit` 2.1.2           | PHPStan understands PHPUnit's asserts. | —                                                  | MIT          |
-| `friendsofphp/php-cs-fixer` 3.95.30       | Formatting, PER Coding Style.          | PHP_CodeSniffer: php-cs-fixer has `@PER-CS` built in. | MIT       |
+| `phpstan/phpstan` 2.3.7                   | Static analysis, level max.            | Psalm: one analyser is enough.                     | MIT          |
+| `phpstan/phpstan-strict-rules` 2.1.2      | Stricter checks.                       | —                                                  | MIT          |
+| `phpstan/phpstan-phpunit` 2.1.4           | PHPStan understands PHPUnit's asserts. | —                                                  | MIT          |
+| `friendsofphp/php-cs-fixer` 3.95.32       | Formatting, PER Coding Style.          | PHP_CodeSniffer: php-cs-fixer has `@PER-CS` built in. | MIT       |
 
 CI only: [coincurve](https://github.com/ofek/coincurve) 21.0.0 (libsecp256k1's Python binding,
 MIT or Apache-2.0, its wheel's hash pinned) for the differential test; Strauss 0.31.1 and

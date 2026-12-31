@@ -8,17 +8,16 @@ use Sattleme\Checkout\Internal\Loop\Loop;
 
 /**
  * The tests' one time scale: SATTLEME_TEST_TIME_SCALE, a whole number from 1 to 6 (1 when unset),
- * multiplies every wall-clock time of the tests together (the timeouts they give the SDK, the
- * delays and waits of the local relays and servers, their sleeps and cancellations, the bounds
- * they assert), so that a slow machine keeps each test's meaning with proportionally more time:
- * the local servers run on the call's one thread, and a slow runner eats the margins (CI's
+ * multiplies every time of the tests together (the timeouts they give the SDK, the delays and
+ * waits of the local relays and servers, their sleeps and cancellations, the bounds they assert,
+ * CPU time included), so that a slow machine keeps each test's meaning with proportionally more
+ * time: the local servers run on the call's one thread, and a slow runner eats the margins (CI's
  * Windows runners: twice Linux's time). At 1, every time is the test's own. At most 6: the
  * tests' longest client timeout, 10 000 ms, stays within the SDK's 60 000. Any other value fails
- * every test that reads it. Never scaled: the CPU time a test counts (HttpClientTest), the SDK's
- * own times (a pong's 5 s, the explorer's reconnections, the 60 s on-chain check) and the bounds
- * a test measures against them, the options a test checks the SDK refuses, an option at the
- * SDK's bound (intervalMs at its 60 000, which a larger value fails), and the clock of the records
- * (World::$now).
+ * every test that reads it. Never scaled: the SDK's own times (a pong's 5 s, the explorer's
+ * reconnections, the 60 s on-chain check) and the bounds a test measures against them, the options
+ * a test checks the SDK refuses, an option at the SDK's bound (intervalMs at its 60 000, which a
+ * larger value fails), and the clock of the records (World::$now).
  */
 final class TestTime
 {
