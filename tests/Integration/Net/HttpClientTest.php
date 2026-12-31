@@ -102,7 +102,8 @@ final class HttpClientTest extends TestCase
         // here, 2.6 s on a busy machine, against 0.6 s and 0.9 to 1.5 s now). The process's CPU
         // time, the local server's included: not the time other processes take, but a busy
         // machine still slows the CPU it gives (shared caches and cores), so the least of three
-        // reads counts.
+        // reads counts, and a slow machine's scale (TestTime) multiplies the bound: at 1, as on
+        // CI's Linux runners, it tells the two apart.
         $chunked = "HTTP/1.1 200 OK\r\nTransfer-Encoding: chunked\r\n\r\n" . str_repeat("1\r\na\r\n", self::MIB) . "0\r\n\r\n";
         $this->plain->on('api.example', static fn(): HttpResponseSpec => HttpResponseSpec::raw($chunked));
         $cpu = static function (): float {
@@ -117,13 +118,14 @@ final class HttpClientTest extends TestCase
 
             return $seconds;
         };
+        $bound = TestTime::seconds(1.5);
         $least = \INF;
-        for ($read = 0; $read < 3 && $least >= 1.5; ++$read) {
+        for ($read = 0; $read < 3 && $least >= $bound; ++$read) {
             $start = $cpu();
             self::assertSame(str_repeat('a', self::MIB), $this->get('https://api.example/', [], 60000)->body);
             $least = min($least, $cpu() - $start);
         }
-        self::assertLessThan(1.5, $least, 'a body of one-byte chunks');
+        self::assertLessThan($bound, $least, 'a body of one-byte chunks');
     }
 
     public function testTheHeadIsBoundedToo(): void
