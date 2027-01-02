@@ -5,7 +5,7 @@ shop's **server**: an integration key in, invoices out, and the check of their p
 custom shops, Magento, WooCommerce and PrestaShop.
 
 - Package: `sattleme/checkout` (Packagist), namespace `Sattleme\Checkout`.
-- Version **1.0.0**. It implements [checkout-spec](https://github.com/sattleme/checkout-spec)
+- Version **1.0.0**. It implements [checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec)
   **1.0.0** (protocol 1), its first public version, pinned in [`spec/`](spec) (imported from a
   clone of it by [`tools/spec/import.php`](tools/spec/import.php)) and checked file by file by its
   tests.
@@ -461,10 +461,10 @@ Development only (exact versions, locked in `composer.lock`, MIT or BSD-3-Clause
 | Package                                   | Why                                    | Alternative set aside                              | Licence      |
 | ----------------------------------------- | -------------------------------------- | -------------------------------------------------- | ------------ |
 | `phpunit/phpunit` 11.5.57                 | Tests (11.5: the last to run on 8.2).  | Pest: a layer over PHPUnit, one more dependency.   | BSD-3-Clause |
-| `phpstan/phpstan` 2.3.7                   | Static analysis, level max.            | Psalm: one analyser is enough.                     | MIT          |
-| `phpstan/phpstan-strict-rules` 2.1.2      | Stricter checks.                       | —                                                  | MIT          |
-| `phpstan/phpstan-phpunit` 2.1.4           | PHPStan understands PHPUnit's asserts. | —                                                  | MIT          |
-| `friendsofphp/php-cs-fixer` 3.95.32       | Formatting, PER Coding Style.          | PHP_CodeSniffer: php-cs-fixer has `@PER-CS` built in. | MIT       |
+| `phpstan/phpstan` 2.4.1                   | Static analysis, level max.            | Psalm: one analyser is enough.                     | MIT          |
+| `phpstan/phpstan-strict-rules` 2.1.3      | Stricter checks.                       | —                                                  | MIT          |
+| `phpstan/phpstan-phpunit` 2.1.11          | PHPStan understands PHPUnit's asserts. | —                                                  | MIT          |
+| `friendsofphp/php-cs-fixer` 3.95.33       | Formatting, PER Coding Style.          | PHP_CodeSniffer: php-cs-fixer has `@PER-CS` built in. | MIT       |
 
 CI only: [coincurve](https://github.com/ofek/coincurve) 21.0.0 (libsecp256k1's Python binding,
 MIT or Apache-2.0, its wheel's hash pinned) for the differential test; Strauss 0.31.1 and

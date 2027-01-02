@@ -11,7 +11,7 @@
         "payments",
         "sattleme"
     ],
-    "homepage": "https://github.com/sattleme/checkout-php",
+    "homepage": "https://github.com/SwissBitcoinPay/checkout-php",
     "authors": [
         {
             "name": "sattle.me",
@@ -19,9 +19,9 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/sattleme/checkout-php/issues",
-        "source": "https://github.com/sattleme/checkout-php",
-        "security": "https://github.com/sattleme/checkout-php/security/policy"
+        "issues": "https://github.com/SwissBitcoinPay/checkout-php/issues",
+        "source": "https://github.com/SwissBitcoinPay/checkout-php",
+        "security": "https://github.com/SwissBitcoinPay/checkout-php/security/policy"
     },
     "require": {
         "php": "^8.2",
@@ -32,10 +32,10 @@
         "ext-pcre": "*"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "3.95.32",
-        "phpstan/phpstan": "2.3.7",
-        "phpstan/phpstan-phpunit": "2.1.4",
-        "phpstan/phpstan-strict-rules": "2.1.2",
+        "friendsofphp/php-cs-fixer": "3.95.33",
+        "phpstan/phpstan": "2.4.1",
+        "phpstan/phpstan-phpunit": "2.1.11",
+        "phpstan/phpstan-strict-rules": "2.1.3",
         "phpunit/phpunit": "11.5.57"
     },
     "autoload": {

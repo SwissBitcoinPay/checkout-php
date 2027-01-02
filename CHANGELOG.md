@@ -1,7 +1,7 @@
 # Changelog
 
 Every version of the SDK, and the version of
-[checkout-spec](https://github.com/sattleme/checkout-spec) it implements. The format follows
+[checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec) it implements. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow
 [semantic versioning](https://semver.org/spec/v2.0.0.html).
 
