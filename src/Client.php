@@ -436,7 +436,7 @@ final class Client
             $checkoutUrl = $this->publishLink($pool, $channel, $relays, $value, $expiresAt);
         }
         // 9. The declaration, on a majority: else the invoice is never shown.
-        if ($decoded !== null && $inside !== null) {
+        if ($decoded !== null) {
             try {
                 $event = Declaration::event($sale, $registry, $decoded->paymentHash, $inside, $this->context->now(), $this->context);
             } catch (\LengthException) {

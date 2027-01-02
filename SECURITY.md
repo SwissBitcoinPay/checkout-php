@@ -21,7 +21,7 @@ keys.
   record, leak a key or a secret, or reach another host than the merchant's relays, its Bitcoin
   node and the services the protocol names (or the node otherwise than its URL's rule allows).
 - A flaw in the protocol itself (a rule of `SPEC.md` that, followed as written, is unsafe) goes to
-  [checkout-spec](https://github.com/sattleme/checkout-spec/security), through the same
+  [checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec/security), through the same
   channels.
 
 We will acknowledge your report, keep you informed, and credit you when the fix is published,
